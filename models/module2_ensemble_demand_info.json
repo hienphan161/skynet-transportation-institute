@@ -1,0 +1,24 @@
+{
+  "ensemble_type": "simple_average",
+  "models_included": [
+    "XGBoost",
+    "LightGBM"
+  ],
+  "ensemble_mape": 2.524086966666985,
+  "individual_models": {
+    "XGBoost": {
+      "model_file": "module2_demand_xgboost.joblib",
+      "test_mape": 0.029176685959100723,
+      "test_rmse": 6.586667854113349,
+      "is_best": false
+    },
+    "LightGBM": {
+      "model_file": "module2_demand_lightgbm.joblib",
+      "test_mape": 0.025197225373450656,
+      "test_rmse": 5.120608845144954,
+      "is_best": true
+    }
+  },
+  "best_individual_model": "LightGBM",
+  "target_achieved": true
+}

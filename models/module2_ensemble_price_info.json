@@ -1,0 +1,38 @@
+{
+  "ensemble_type": "simple_average",
+  "models_included": [
+    "LightGBM",
+    "XGBoost",
+    "Random Forest",
+    "Gradient Boosting"
+  ],
+  "ensemble_rmse": 2.1313508917997397,
+  "individual_models": {
+    "LightGBM": {
+      "model_file": "module2_price_lightgbm.joblib",
+      "test_rmse": 2.139396501704557,
+      "test_mape": 0.11917442800792932,
+      "is_best": true
+    },
+    "XGBoost": {
+      "model_file": "module2_price_xgboost.joblib",
+      "test_rmse": 2.1447035413015363,
+      "test_mape": 0.11954944224379292,
+      "is_best": false
+    },
+    "Random Forest": {
+      "model_file": "module2_price_random_forest.joblib",
+      "test_rmse": 2.141794687102459,
+      "test_mape": 0.11923305785212854,
+      "is_best": false
+    },
+    "Gradient Boosting": {
+      "model_file": "module2_price_gradient_boosting.joblib",
+      "test_rmse": 2.1399958349427566,
+      "test_mape": 0.11910337012295971,
+      "is_best": false
+    }
+  },
+  "best_individual_model": "LightGBM",
+  "target_achieved": true
+}
